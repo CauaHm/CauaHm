@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-label="A cidade que construí este ano: contribuições em 3D">
+<title>A cidade que construí este ano: contribuições em 3D</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0f1630"/><stop offset="1" stop-color="#0a0f1f"/>
+  </linearGradient>
+  <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+    <feGaussianBlur stdDeviation="6" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<style>
+  text { font-family: 'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; fill: #e6edf3; }
+  .muted { fill: #8b98b8; }
+  .accent { fill: #5eead4; }
+  .star { fill: #fff; animation: twinkle 4s ease-in-out infinite; }
+  .cursor { animation: blink 1.1s steps(1) infinite; }
+  @keyframes twinkle { 0%,100% { opacity: .15; } 50% { opacity: .8; } }
+  @keyframes blink { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  .bld { animation: rise .7s ease-out both; } @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+</style>
+<rect x="1" y="1" width="898" height="318" rx="18" fill="url(#bg)" stroke="#2f9e78" stroke-opacity=".75" stroke-width="1.5"/>
+<circle class="star" cx="438.0" cy="212.8" r="0.8" style="animation-delay:2.84s"/>
+<circle class="star" cx="363.6" cy="181.4" r="0.8" style="animation-delay:2.92s"/>
+<circle class="star" cx="363.9" cy="215.7" r="0.6" style="animation-delay:1.76s"/>
+<circle class="star" cx="604.6" cy="203.1" r="1.1" style="animation-delay:0.20s"/>
+<circle class="star" cx="525.9" cy="237.3" r="1.1" style="animation-delay:2.80s"/>
+<circle class="star" cx="538.2" cy="232.5" r="1.1" style="animation-delay:2.73s"/>
+<circle class="star" cx="66.4" cy="96.7" r="0.6" style="animation-delay:2.52s"/>
+<circle class="star" cx="873.4" cy="110.2" r="0.8" style="animation-delay:1.56s"/>
+<circle class="star" cx="698.7" cy="212.6" r="0.6" style="animation-delay:3.42s"/>
+<circle class="star" cx="295.6" cy="45.7" r="0.6" style="animation-delay:0.57s"/>
+<circle class="star" cx="89.9" cy="36.0" r="0.6" style="animation-delay:1.58s"/>
+<circle class="star" cx="213.2" cy="276.0" r="0.8" style="animation-delay:3.21s"/>
+<circle class="star" cx="165.6" cy="156.2" r="0.8" style="animation-delay:1.96s"/>
+<circle class="star" cx="794.2" cy="81.9" r="0.6" style="animation-delay:1.09s"/>
+<circle class="star" cx="874.2" cy="241.9" r="0.8" style="animation-delay:0.16s"/>
+<circle class="star" cx="261.4" cy="226.1" r="0.8" style="animation-delay:0.50s"/>
+<circle class="star" cx="55.8" cy="93.2" r="0.8" style="animation-delay:3.34s"/>
+<circle class="star" cx="470.4" cy="108.3" r="1.1" style="animation-delay:2.84s"/>
+<circle class="star" cx="28.5" cy="204.0" r="0.8" style="animation-delay:3.55s"/>
+<circle class="star" cx="442.8" cy="198.5" r="0.6" style="animation-delay:0.06s"/>
+<circle class="star" cx="704.7" cy="235.4" r="1.1" style="animation-delay:1.02s"/>
+<circle class="star" cx="85.9" cy="60.3" r="1.1" style="animation-delay:2.97s"/>
+<circle class="star" cx="243.4" cy="253.2" r="0.6" style="animation-delay:0.65s"/>
+<circle class="star" cx="568.1" cy="135.2" r="0.6" style="animation-delay:3.09s"/>
+<circle class="star" cx="248.7" cy="164.2" r="0.8" style="animation-delay:0.99s"/>
+<circle class="star" cx="373.5" cy="142.6" r="0.6" style="animation-delay:1.83s"/>
+
+<text x="34" y="54" font-size="20" font-weight="700">A cidade que construí este ano</text>
+<text x="866" y="40" font-size="12" class="accent" text-anchor="end">visão 3D<tspan class="cursor">_</tspan></text>
+<text x="34" y="104" font-size="12" class="accent" letter-spacing="1.5">CONTRIBUIÇÕES</text>
+<text x="32" y="150" font-size="42" font-weight="700">73</text>
+<text x="34" y="188" font-size="13">18 dias ativos</text>
+<text x="34" y="212" font-size="13">Recorde num dia: 13 (26/08)</text>
+<text x="34" y="236" font-size="13">Maior sequência: 4 dias</text>
+<text x="34" y="260" font-size="13">Sequência atual: 0 dias</text>
+<circle cx="39" cy="286" r="4" fill="#3b4a6b"/>
+<text x="50" y="290" font-size="13" class="accent">Hoje: 0 contribuições</text>
+<polygon points="400.0,262.0 818.7,126.9 852.3,150.0 433.6,285.1" fill="#0c2a2a" stroke="#1d5c52" stroke-width=".8"/>
+<path d="M400.0 262.0L433.6 285.1M407.9 259.4L441.5 282.6M415.8 256.9L449.4 280.0M423.7 254.3L457.3 277.4M431.6 251.8L465.2 274.9M439.5 249.2L473.1 272.4M447.4 246.7L481.0 269.8M455.3 244.2L488.9 267.2M463.2 241.6L496.8 264.7M471.1 239.1L504.7 262.2M479.0 236.5L512.6 259.6M486.9 233.9L520.5 257.1M494.8 231.4L528.4 254.5M502.7 228.8L536.3 251.9M510.6 226.3L544.2 249.4M518.5 223.8L552.1 246.8M526.4 221.2L560.0 244.3M534.3 218.7L567.9 241.8M542.2 216.1L575.8 239.2M550.1 213.6L583.7 236.7M558.0 211.0L591.6 234.1M565.9 208.4L599.5 231.5M573.8 205.9L607.4 229.0M581.7 203.3L615.3 226.4M589.6 200.8L623.2 223.9M597.5 198.2L631.1 221.3M605.4 195.7L639.0 218.8M613.3 193.2L646.9 216.2M621.2 190.6L654.8 213.7M629.1 188.1L662.7 211.2M637.0 185.5L670.6 208.6M644.9 182.9L678.5 206.0M652.8 180.4L686.4 203.5M660.7 177.9L694.3 201.0M668.6 175.3L702.2 198.4M676.5 172.8L710.1 195.8M684.4 170.2L718.0 193.3M692.3 167.7L725.9 190.8M700.2 165.1L733.8 188.2M708.1 162.6L741.7 185.7M716.0 160.0L749.6 183.1M723.9 157.4L757.5 180.5M731.8 154.9L765.4 178.0M739.7 152.4L773.3 175.5M747.6 149.8L781.2 172.9M755.5 147.2L789.1 170.3M763.4 144.7L797.0 167.8M771.3 142.2L804.9 165.2M779.2 139.6L812.8 162.7M787.1 137.1L820.7 160.2M795.0 134.5L828.6 157.6M802.9 132.0L836.5 155.1M810.8 129.4L844.4 152.5M818.7 126.9L852.3 150.0M400.0 262.0L818.7 126.9M404.8 265.3L823.5 130.2M409.6 268.6L828.3 133.5M414.4 271.9L833.1 136.8M419.2 275.2L837.9 140.1M424.0 278.5L842.7 143.4M428.8 281.8L847.5 146.7M433.6 285.1L852.3 150.0" stroke="#1d5c52" stroke-width=".5" opacity=".7"/>
+<g class="bld" style="animation-delay:1.20s"><polygon points="790.6,146.3 794.0,148.7 794.0,61.7 790.6,59.4" fill="#3bb895"/><polygon points="794.0,148.7 799.7,146.8 799.7,59.9 794.0,61.7" fill="#2c917a"/><polygon points="790.6,59.4 796.3,57.5 799.7,59.9 794.0,61.7" fill="#7af0d2"/><title>2026-12-01: 11</title></g><g class="bld" style="animation-delay:1.20s"><polygon points="795.4,149.6 798.8,152.0 798.8,58.0 795.4,55.6" fill="#3bb895"/><polygon points="798.8,152.0 804.5,150.1 804.5,56.1 798.8,58.0" fill="#2c917a"/><polygon points="795.4,55.6 801.1,53.8 804.5,56.1 798.8,58.0" fill="#7af0d2"/><title>2026-12-02: 13</title></g><g class="bld" style="animation-delay:1.20s"><polygon points="800.2,152.9 803.6,155.3 803.6,114.8 800.2,112.4" fill="#14493d"/><polygon points="803.6,155.3 809.3,153.4 809.3,112.9 803.6,114.8" fill="#0e3a31"/><polygon points="800.2,112.4 805.9,110.6 809.3,112.9 803.6,114.8" fill="#1f6f5c"/><title>2026-12-03: 2</title></g><g class="bld" style="animation-delay:1.20s"><polygon points="805.0,156.2 808.4,158.6 808.4,118.1 805.0,115.7" fill="#14493d"/><polygon points="808.4,158.6 814.1,156.7 814.1,116.2 808.4,118.1" fill="#0e3a31"/><polygon points="805.0,115.7 810.7,113.9 814.1,116.2 808.4,118.1" fill="#1f6f5c"/><title>2026-12-04: 2</title></g><g class="bld" style="animation-delay:1.10s"><polygon points="759.0,156.5 762.4,158.9 762.4,128.5 759.0,126.1" fill="#14493d"/><polygon points="762.4,158.9 768.1,157.0 768.1,126.6 762.4,128.5" fill="#0e3a31"/><polygon points="759.0,126.1 764.7,124.3 768.1,126.6 762.4,128.5" fill="#1f6f5c"/><title>2026-11-03: 1</title></g><g class="bld" style="animation-delay:0.95s"><polygon points="706.8,168.5 710.2,170.9 710.2,130.4 706.8,128.0" fill="#14493d"/><polygon points="710.2,170.9 715.9,169.0 715.9,128.5 710.2,130.4" fill="#0e3a31"/><polygon points="706.8,128.0 712.5,126.2 715.9,128.5 710.2,130.4" fill="#1f6f5c"/><title>2026-09-21: 2</title></g><g class="bld" style="animation-delay:1.05s"><polygon points="757.6,171.5 761.0,173.9 761.0,143.5 757.6,141.1" fill="#14493d"/><polygon points="761.0,173.9 766.7,172.0 766.7,141.6 761.0,143.5" fill="#0e3a31"/><polygon points="757.6,141.1 763.3,139.3 766.7,141.6 761.0,143.5" fill="#1f6f5c"/><title>2026-10-23: 1</title></g><g class="bld" style="animation-delay:0.88s"><polygon points="683.1,176.2 686.5,178.5 686.5,148.1 683.1,145.7" fill="#14493d"/><polygon points="686.5,178.5 692.2,176.7 692.2,146.3 686.5,148.1" fill="#0e3a31"/><polygon points="683.1,145.7 688.8,143.9 692.2,146.3 686.5,148.1" fill="#1f6f5c"/><title>2026-08-31: 1</title></g><g class="bld" style="animation-delay:0.90s"><polygon points="695.8,176.9 699.2,179.3 699.2,138.8 695.8,136.4" fill="#14493d"/><polygon points="699.2,179.3 704.9,177.4 704.9,136.9 699.2,138.8" fill="#0e3a31"/><polygon points="695.8,136.4 701.5,134.6 704.9,136.9 699.2,138.8" fill="#1f6f5c"/><title>2026-09-08: 2</title></g><g class="bld" style="animation-delay:0.90s"><polygon points="700.6,180.2 704.0,182.6 704.0,142.1 700.6,139.7" fill="#14493d"/><polygon points="704.0,182.6 709.7,180.7 709.7,140.2 704.0,142.1" fill="#0e3a31"/><polygon points="700.6,139.7 706.3,137.9 709.7,140.2 704.0,142.1" fill="#1f6f5c"/><title>2026-09-09: 2</title></g><g class="bld" style="animation-delay:0.85s"><polygon points="684.8,185.3 688.2,187.7 688.2,93.7 684.8,91.3" fill="#3bb895"/><polygon points="688.2,187.7 693.9,185.8 693.9,91.8 688.2,93.7" fill="#2c917a"/><polygon points="684.8,91.3 690.5,89.5 693.9,91.8 688.2,93.7" fill="#7af0d2"/><title>2026-08-26: 13</title></g><g class="bld" style="animation-delay:0.85s"><polygon points="689.6,188.6 693.0,191.0 693.0,115.9 689.6,113.6" fill="#249073"/><polygon points="693.0,191.0 698.7,189.1 698.7,114.1 693.0,115.9" fill="#1b6f59"/><polygon points="689.6,113.6 695.3,111.7 698.7,114.1 693.0,115.9" fill="#3fd1ab"/><title>2026-08-27: 8</title></g><g class="bld" style="animation-delay:0.80s"><polygon points="683.4,200.3 686.8,202.7 686.8,172.3 683.4,169.9" fill="#14493d"/><polygon points="686.8,202.7 692.5,200.8 692.5,170.4 686.8,172.3" fill="#0e3a31"/><polygon points="683.4,169.9 689.1,168.1 692.5,170.4 686.8,172.3" fill="#1f6f5c"/><title>2026-08-15: 1</title></g><g class="bld" style="animation-delay:0.33s"><polygon points="504.5,229.0 507.9,231.3 507.9,170.8 504.5,168.4" fill="#1b6b58"/><polygon points="507.9,231.3 513.6,229.5 513.6,168.9 507.9,170.8" fill="#145545"/><polygon points="504.5,168.4 510.2,166.5 513.6,168.9 507.9,170.8" fill="#2aa184"/><title>2026-03-29: 5</title></g><g class="bld" style="animation-delay:0.20s"><polygon points="479.4,251.6 482.8,254.0 482.8,213.5 479.4,211.1" fill="#14493d"/><polygon points="482.8,254.0 488.5,252.1 488.5,211.6 482.8,213.5" fill="#0e3a31"/><polygon points="479.4,211.1 485.1,209.3 488.5,211.6 482.8,213.5" fill="#1f6f5c"/><title>2026-02-25: 2</title></g><g class="bld" style="animation-delay:0.23s"><polygon points="496.9,255.7 500.3,258.0 500.3,197.5 496.9,195.1" fill="#1b6b58"/><polygon points="500.3,258.0 506.0,256.2 506.0,195.6 500.3,197.5" fill="#145545"/><polygon points="496.9,195.1 502.6,193.2 506.0,195.6 500.3,197.5" fill="#2aa184"/><title>2026-03-06: 5</title></g><g class="bld" style="animation-delay:0.18s"><polygon points="476.3,257.5 479.7,259.8 479.7,229.4 476.3,227.0" fill="#14493d"/><polygon points="479.7,259.8 485.4,258.0 485.4,227.6 479.7,229.4" fill="#0e3a31"/><polygon points="476.3,227.0 482.0,225.2 485.4,227.6 479.7,229.4" fill="#1f6f5c"/><title>2026-02-19: 1</title></g><g class="bld" style="animation-delay:0.18s"><polygon points="481.1,260.8 484.5,263.1 484.5,232.7 481.1,230.3" fill="#14493d"/><polygon points="484.5,263.1 490.2,261.3 490.2,230.9 484.5,232.7" fill="#0e3a31"/><polygon points="481.1,230.3 486.8,228.5 490.2,230.9 484.5,232.7" fill="#1f6f5c"/><title>2026-02-20: 1</title></g>
+<text x="440.4" y="295.8" font-size="10" class="muted">dez</text><text x="511.5" y="272.9" font-size="10" class="muted">mar</text><text x="582.6" y="249.9" font-size="10" class="muted">mai</text><text x="653.7" y="227.0" font-size="10" class="muted">jul</text><text x="724.8" y="204.0" font-size="10" class="muted">set</text><text x="795.9" y="181.1" font-size="10" class="muted">nov</text>
+</svg>
